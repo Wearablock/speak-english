@@ -52,5 +52,5 @@ class AdConfig {
   static const int interstitialMinIntervalSeconds = 60;
 
   /// 전면 광고 표시 빈도 (N개 레슨마다)
-  static const int interstitialFrequencyLessons = 3;
+  static const int interstitialFrequencyLessons = 5;
 }

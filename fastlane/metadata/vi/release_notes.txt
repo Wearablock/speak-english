@@ -1,4 +1,1 @@
-- Thêm 5 bài học mới (tổng cộng 85)
-- Tối ưu dung lượng ứng dụng với chiến lược dữ liệu từ xa
-- Cân bằng tỷ lệ ôn tập và bài mới (50/50)
-- Cải thiện giao diện
+- Sửa lỗi nhỏ và cải thiện độ ổn định

@@ -1,4 +1,1 @@
-- Added 5 new lessons (85 total)
-- Optimized app size with remote-first data strategy
-- Balanced review and new lesson ratio (50/50)
-- UI improvements
+- Minor bug fixes and stability improvements

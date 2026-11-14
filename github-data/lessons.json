@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "categories": [
     {
       "id": 1,
@@ -1981,6 +1981,236 @@
         "vi": "Cho tôi xin hóa đơn quà tặng được không?",
         "zh-CN": "能给我一张礼品收据吗？",
         "zh-TW": "能給我一張禮品收據嗎？"
+      }
+    },
+    {
+      "id": 86,
+      "sentence": "Do you offer free gift wrapping?",
+      "category_id": 5,
+      "difficulty": 2,
+      "translations": {
+        "ar": "هل تقدمون تغليف هدايا مجاني؟",
+        "de": "Bieten Sie kostenloses Geschenkverpacken an?",
+        "en": "Do you offer free gift wrapping?",
+        "es": "¿Ofrecen envoltorio de regalo gratis?",
+        "fr": "Offrez-vous un emballage cadeau gratuit ?",
+        "hi": "क्या आप मुफ्त गिफ्ट रैपिंग की सुविधा देते हैं?",
+        "it": "Offrite la confezione regalo gratuita?",
+        "ja": "無料のギフトラッピングはありますか？",
+        "ko": "무료 선물 포장이 되나요?",
+        "pt": "Vocês oferecem embrulho de presente grátis?",
+        "ru": "Вы предлагаете бесплатную подарочную упаковку?",
+        "th": "มีบริการห่อของขวัญฟรีไหมคะ?",
+        "vi": "Bạn có gói quà miễn phí không?",
+        "zh-CN": "你们提供免费的礼品包装吗？",
+        "zh-TW": "你們提供免費的禮品包裝嗎？"
+      }
+    },
+    {
+      "id": 87,
+      "sentence": "I'd like to exchange this for a different size.",
+      "category_id": 5,
+      "difficulty": 2,
+      "translations": {
+        "ar": "أود استبدال هذا بمقاس مختلف.",
+        "de": "Ich möchte das gegen eine andere Größe umtauschen.",
+        "en": "I'd like to exchange this for a different size.",
+        "es": "Me gustaría cambiar esto por otra talla.",
+        "fr": "Je voudrais échanger ceci pour une autre taille.",
+        "hi": "मैं इसे दूसरे साइज़ में बदलना चाहूँगा।",
+        "it": "Vorrei cambiare questo con una taglia diversa.",
+        "ja": "これを別のサイズに交換したいのですが。",
+        "ko": "이걸 다른 사이즈로 교환하고 싶어요.",
+        "pt": "Gostaria de trocar isso por um tamanho diferente.",
+        "ru": "Я хотел бы обменять это на другой размер.",
+        "th": "ฉันอยากเปลี่ยนสิ่งนี้เป็นไซส์อื่นค่ะ",
+        "vi": "Tôi muốn đổi cái này sang size khác.",
+        "zh-CN": "我想把这个换成其他尺码。",
+        "zh-TW": "我想把這個換成其他尺碼。"
+      }
+    },
+    {
+      "id": 88,
+      "sentence": "Does this come with a warranty?",
+      "category_id": 5,
+      "difficulty": 2,
+      "translations": {
+        "ar": "هل يأتي هذا مع ضمان؟",
+        "de": "Hat das eine Garantie?",
+        "en": "Does this come with a warranty?",
+        "es": "¿Esto viene con garantía?",
+        "fr": "Est-ce que cela est garanti ?",
+        "hi": "क्या इसके साथ वारंटी मिलती है?",
+        "it": "Questo ha la garanzia?",
+        "ja": "これには保証が付いていますか？",
+        "ko": "이거 보증이 되나요?",
+        "pt": "Isso vem com garantia?",
+        "ru": "На это есть гарантия?",
+        "th": "สินค้านี้มีการรับประกันไหมคะ?",
+        "vi": "Sản phẩm này có bảo hành không?",
+        "zh-CN": "这个有保修吗？",
+        "zh-TW": "這個有保固嗎？"
+      }
+    },
+    {
+      "id": 89,
+      "sentence": "Good morning, everyone.",
+      "category_id": 3,
+      "difficulty": 1,
+      "translations": {
+        "ar": "صباح الخير للجميع.",
+        "de": "Guten Morgen allerseits.",
+        "en": "Good morning, everyone.",
+        "es": "Buenos días a todos.",
+        "fr": "Bonjour à tous.",
+        "hi": "सभी को सुप्रभात।",
+        "it": "Buongiorno a tutti.",
+        "ja": "皆さん、おはようございます。",
+        "ko": "여러분, 좋은 아침입니다.",
+        "pt": "Bom dia a todos.",
+        "ru": "Доброе утро всем.",
+        "th": "สวัสดีตอนเช้าครับทุกคน",
+        "vi": "Chào buổi sáng mọi người.",
+        "zh-CN": "大家早上好。",
+        "zh-TW": "大家早安。"
+      }
+    },
+    {
+      "id": 90,
+      "sentence": "What's the deadline for this project?",
+      "category_id": 3,
+      "difficulty": 1,
+      "translations": {
+        "ar": "ما هو الموعد النهائي لهذا المشروع؟",
+        "de": "Was ist die Frist für dieses Projekt?",
+        "en": "What's the deadline for this project?",
+        "es": "¿Cuál es la fecha límite para este proyecto?",
+        "fr": "Quelle est la date limite pour ce projet ?",
+        "hi": "इस प्रोजेक्ट की डेडलाइन क्या है?",
+        "it": "Qual è la scadenza per questo progetto?",
+        "ja": "このプロジェクトの締め切りはいつですか？",
+        "ko": "이 프로젝트 마감일이 언제인가요?",
+        "pt": "Qual é o prazo para este projeto?",
+        "ru": "Какой крайний срок этого проекта?",
+        "th": "โปรเจกต์นี้มีกำหนดส่งเมื่อไหร่ครับ?",
+        "vi": "Hạn chót của dự án này là khi nào?",
+        "zh-CN": "这个项目的截止日期是什么时候？",
+        "zh-TW": "這個專案的截止日期是什麼時候？"
+      }
+    },
+    {
+      "id": 91,
+      "sentence": "I'll send you the agenda before the meeting.",
+      "category_id": 3,
+      "difficulty": 2,
+      "translations": {
+        "ar": "سأرسل لك جدول الأعمال قبل الاجتماع.",
+        "de": "Ich schicke Ihnen die Tagesordnung vor dem Meeting.",
+        "en": "I'll send you the agenda before the meeting.",
+        "es": "Le enviaré la agenda antes de la reunión.",
+        "fr": "Je vous enverrai l'ordre du jour avant la réunion.",
+        "hi": "मैं मीटिंग से पहले आपको एजेंडा भेज दूँगा।",
+        "it": "Le invierò l'ordine del giorno prima della riunione.",
+        "ja": "会議の前に議題をお送りします。",
+        "ko": "회의 전에 안건을 보내드리겠습니다.",
+        "pt": "Vou enviar a pauta antes da reunião.",
+        "ru": "Я отправлю вам повестку до встречи.",
+        "th": "ฉันจะส่งวาระการประชุมให้ก่อนเริ่มประชุมครับ",
+        "vi": "Tôi sẽ gửi chương trình họp trước cuộc họp.",
+        "zh-CN": "我会在会议前把议程发给你。",
+        "zh-TW": "我會在會議前把議程寄給你。"
+      }
+    },
+    {
+      "id": 92,
+      "sentence": "Could you call a taxi for me, please?",
+      "category_id": 4,
+      "difficulty": 2,
+      "translations": {
+        "ar": "هل يمكنك أن تستدعي لي سيارة أجرة من فضلك؟",
+        "de": "Könnten Sie mir bitte ein Taxi rufen?",
+        "en": "Could you call a taxi for me, please?",
+        "es": "¿Podría llamar un taxi para mí, por favor?",
+        "fr": "Pourriez-vous m'appeler un taxi, s'il vous plaît ?",
+        "hi": "क्या आप मेरे लिए टैक्सी बुला सकते हैं?",
+        "it": "Potrebbe chiamarmi un taxi, per favore?",
+        "ja": "タクシーを呼んでいただけますか？",
+        "ko": "택시를 불러주시겠어요?",
+        "pt": "Poderia chamar um táxi para mim, por favor?",
+        "ru": "Не могли бы вы вызвать мне такси?",
+        "th": "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหมครับ?",
+        "vi": "Bạn có thể gọi taxi giúp tôi được không?",
+        "zh-CN": "能帮我叫一辆出租车吗？",
+        "zh-TW": "能幫我叫一輛計程車嗎？"
+      }
+    },
+    {
+      "id": 93,
+      "sentence": "I seem to have lost my passport. Could you help me?",
+      "category_id": 4,
+      "difficulty": 3,
+      "translations": {
+        "ar": "يبدو أنني فقدت جواز سفري. هل يمكنك مساعدتي؟",
+        "de": "Ich habe anscheinend meinen Reisepass verloren. Könnten Sie mir helfen?",
+        "en": "I seem to have lost my passport. Could you help me?",
+        "es": "Parece que he perdido mi pasaporte. ¿Podría ayudarme?",
+        "fr": "J'ai l'impression d'avoir perdu mon passeport. Pourriez-vous m'aider ?",
+        "hi": "लगता है मेरा पासपोर्ट खो गया है। क्या आप मेरी मदद कर सकते हैं?",
+        "it": "Sembra che abbia perso il passaporto. Potrebbe aiutarmi?",
+        "ja": "パスポートをなくしてしまったようです。助けていただけますか？",
+        "ko": "여권을 잃어버린 것 같아요. 도와주시겠어요?",
+        "pt": "Parece que perdi meu passaporte. Poderia me ajudar?",
+        "ru": "Кажется, я потерял паспорт. Не могли бы вы мне помочь?",
+        "th": "ดูเหมือนฉันทำพาสปอร์ตหาย ช่วยหน่อยได้ไหมครับ?",
+        "vi": "Hình như tôi bị mất hộ chiếu. Bạn có thể giúp tôi không?",
+        "zh-CN": "我好像把护照弄丢了。你能帮帮我吗？",
+        "zh-TW": "我好像把護照弄丟了。你能幫幫我嗎？"
+      }
+    },
+    {
+      "id": 94,
+      "sentence": "I can't thank you enough for everything you've done.",
+      "category_id": 1,
+      "difficulty": 3,
+      "translations": {
+        "ar": "لا أستطيع أن أشكرك بما فيه الكفاية على كل ما فعلته.",
+        "de": "Ich kann Ihnen nicht genug für alles danken, was Sie getan haben.",
+        "en": "I can't thank you enough for everything you've done.",
+        "es": "No tengo palabras para agradecerte todo lo que has hecho.",
+        "fr": "Je ne vous remercierai jamais assez pour tout ce que vous avez fait.",
+        "hi": "आपने जो कुछ किया है उसके लिए मैं आपका जितना शुक्रिया करूँ कम है।",
+        "it": "Non potrò mai ringraziarti abbastanza per tutto quello che hai fatto.",
+        "ja": "あなたがしてくださったすべてのことに、感謝してもしきれません。",
+        "ko": "해주신 모든 것에 감사드려도 모자랄 정도입니다.",
+        "pt": "Não tenho como agradecer o suficiente por tudo o que você fez.",
+        "ru": "Я не могу в полной мере выразить благодарность за всё, что вы сделали.",
+        "th": "ฉันรู้สึกขอบคุณไม่หมดสำหรับทุกสิ่งที่คุณทำให้",
+        "vi": "Tôi không biết cảm ơn bạn thế nào cho đủ vì tất cả những gì bạn đã làm.",
+        "zh-CN": "对您所做的一切，我感激不尽。",
+        "zh-TW": "對您所做的一切，我感激不盡。"
+      }
+    },
+    {
+      "id": 95,
+      "sentence": "Would you mind keeping an eye on my bag for a moment?",
+      "category_id": 2,
+      "difficulty": 3,
+      "translations": {
+        "ar": "هل تمانع في مراقبة حقيبتي للحظة؟",
+        "de": "Würden Sie bitte kurz auf meine Tasche aufpassen?",
+        "en": "Would you mind keeping an eye on my bag for a moment?",
+        "es": "¿Le importaría vigilar mi bolso un momento?",
+        "fr": "Pourriez-vous surveiller mon sac un instant ?",
+        "hi": "क्या आप एक पल के लिए मेरे बैग पर नज़र रख सकते हैं?",
+        "it": "Le dispiacerebbe tenere d'occhio la mia borsa per un momento?",
+        "ja": "少しの間、私の荷物を見ていていただけますか？",
+        "ko": "잠깐 제 가방 좀 봐주시겠어요?",
+        "pt": "Você se importaria de ficar de olho na minha bolsa por um momento?",
+        "ru": "Вы не могли бы присмотреть за моей сумкой минутку?",
+        "th": "ช่วยดูกระเป๋าให้สักครู่ได้ไหมครับ?",
+        "vi": "Bạn có thể trông giúp tôi cái túi một lát được không?",
+        "zh-CN": "你能帮我看一下包吗？",
+        "zh-TW": "你能幫我看一下包嗎？"
       }
     }
   ]

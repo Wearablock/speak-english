@@ -1,4 +1,1 @@
-- 5 yeni ders eklendi (toplam 85)
-- Uzak veri stratejisiyle uygulama boyutu optimize edildi
-- Tekrar ve yeni ders oranı dengelendi (50/50)
-- Arayüz iyileştirmeleri
+- Küçük hata düzeltmeleri ve kararlılık iyileştirmeleri

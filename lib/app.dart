@@ -5,6 +5,7 @@ import 'l10n/app_localizations.dart';
 import 'theme/app_theme.dart';
 import 'screens/main/main_screen.dart';
 import 'screens/onboarding/goal_onboarding_screen.dart';
+import 'services/ad_service.dart';
 import 'services/preferences_service.dart';
 
 class SpeakEnglishApp extends StatefulWidget {
@@ -77,6 +78,13 @@ class _AppHomeState extends State<_AppHome> {
   void initState() {
     super.initState();
     _checkOnboarding();
+
+    // UI 렌더링 완료 후 광고 지연 로드 (오디오 누출 방지)
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      Future.delayed(const Duration(seconds: 2), () {
+        AdService().loadInterstitialAd();
+      });
+    });
   }
 
   void _checkOnboarding() {

@@ -50,6 +50,7 @@ platform :ios do
   desc "Upload metadata to App Store Connect"
   lane :upload_metadata do
     deliver(
+      api_key: api_key,
       skip_binary_upload: true,
       skip_metadata: false,
       skip_screenshots: true,

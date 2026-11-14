@@ -53,8 +53,7 @@ class AdService {
       _isInitialized = true;
       debugPrint('[AdService] 초기화 완료');
 
-      // 전면 광고 미리 로드
-      await loadInterstitialAd();
+      // 광고 로드는 UI 렌더링 후 지연 호출 (app.dart에서 처리)
     } catch (e) {
       debugPrint('[AdService] 초기화 실패: $e');
       _isInitialized = false;
@@ -67,6 +66,11 @@ class AdService {
 
   Future<void> loadInterstitialAd() async {
     if (!AdConfig.adsEnabled) return;
+
+    // 기존 광고 인스턴스 정리
+    _interstitialAd?.dispose();
+    _interstitialAd = null;
+    _isInterstitialAdReady = false;
 
     await InterstitialAd.load(
       adUnitId: AdConfig.interstitialAdUnitId,

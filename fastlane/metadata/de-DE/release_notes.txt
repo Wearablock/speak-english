@@ -1,4 +1,1 @@
-- 5 neue Lektionen hinzugefügt (85 insgesamt)
-- App-Größe mit Remote-Datenstrategie optimiert
-- Ausgewogenes Verhältnis von Wiederholung und neuen Lektionen (50/50)
-- UI-Verbesserungen
+- Kleinere Fehlerbehebungen und Stabilitätsverbesserungen

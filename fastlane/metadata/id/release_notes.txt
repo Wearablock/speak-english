@@ -1,4 +1,1 @@
-- 5 pelajaran baru ditambahkan (total 85)
-- Ukuran aplikasi dioptimalkan dengan strategi data jarak jauh
-- Rasio seimbang antara ulasan dan pelajaran baru (50/50)
-- Perbaikan UI
+- Perbaikan bug kecil dan peningkatan stabilitas
